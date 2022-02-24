@@ -15,4 +15,10 @@ Now you have be4stboard installed, at least for some time. When booting up the b
 
 ## Setting up
 * Run `npx be4stboard setup`, this will generate the config files and provides an easy tool 
-* Fill in the `Authentication`, information on how to obtain these values is available here 
+* Fill in the `Authentication` section, information on how to obtain these values is available [here](https://github.com/twboom/Be4stBoardBot/wiki/Authentication).
+* Fill in the `Permissions` section, information on how to obtain these values is available [here](https://github.com/twboom/Be4stBoardBot/wiki/Permissions).
+* Run `npx be4stboard deploy-commands`, this will tell Discord which slash commands the bot will use. You'll only need to do this once for every bot account!
+
+## Running the bot
+* Run `npx be4stboard bot`, this will start the bot. If it doesn't give any errors, you've set it up right!
+* To stop the bot, type `ctrl` + `c`. This will stop the script, after that, you can close the terminal
