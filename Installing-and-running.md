@@ -8,7 +8,7 @@ If you already have those, I advise you to install the latest update.
 * Create a folder on your computer for the files to live in
 * Open your terminal in that folder (on windows you can do this by typing `cmd` into the navigation bar in Windows Explorer)
 
-# Running
+# Using Be4stBoard
 * Run `npx be4stboard`, it might ask you if you want to download it and/or it's dependencies, answer yes to all of it
 
 Now you have be4stboard installed, at least for some time. When booting up the bot later, it might ask to install it again.
