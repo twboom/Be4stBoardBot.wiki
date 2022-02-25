@@ -7,11 +7,10 @@ If you already have those, I advise you to install the latest update.
 # Downloading Be4stBoard Bot
 * Create a folder on your computer for the files to live in
 * Open your terminal in that folder (on windows you can do this by typing `cmd` into the navigation bar in Windows Explorer)
+* Type `npm install be4stboard`
 
 # Using Be4stBoard
-* Run `npx be4stboard`, it might ask you if you want to download it and/or it's dependencies, answer yes to all of it
-
-Now you have be4stboard installed, at least for some time. When booting up the bot later, it might ask to install it again.
+* Run `npx be4stboard`, this will bring up the CLI tool I've included for setting up, deploying commands and running the bot
 
 ## Setting up
 * Run `npx be4stboard setup`, this will generate the config files and provides an easy tool 
