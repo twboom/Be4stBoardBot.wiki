@@ -8,7 +8,7 @@ If you already have those, I advise you to install the latest update.
 * Create a folder on your computer for the files to live in
 * Open your terminal in that folder (on windows you can do this by typing `cmd` into the navigation bar in Windows Explorer)
 * Type `npm install be4stboard`
-* **OPTINAL:** Download the assets to the folder with the command `npx be4stboard download-files`, this is not required in any way, but it greatly reduces the response times for playing a sample in addition to saving bandwidth by not requesting each file when needed.
+* **OPTINAL:** Download the assets to the folder with the command `npx be4stboard download-files`, this is not required in any way, but it greatly reduces the response times for playing a sample in addition to saving bandwidth by not requesting each file when needed. Read more about this [here](https://be4stboard.thijsboom.com/api/sounds.json)
 
 # Using Be4stBoard
 * Run `npx be4stboard`, this will bring up the CLI tool I've included for setting up, deploying commands and running the bot
