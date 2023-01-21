@@ -33,6 +33,6 @@ This will download all the assets, like the sound files, to a folder named `cach
 
 This is an completely optional step. When the bot is starting up it will check for local files, if they are not download or aren't complete, the bot will exclusively use remote files. During the checking process, it will tell the user if it will be using the local files or not. When not complete, you can just run this script again and it will fix the files.
 
-When running, it will check for (and if existing, emptying) the cache folder. After that, it will download all necessary files, this includes the list of sounds in JSON format ([found here](https://be4stboard.thijsboom.com/api/sounds.json)) and the sound files themself.
+When running, it will check for (and if existing, emptying) the cache folder. After that, it will download all necessary files, this includes the list of sounds in JSON format ([found here](https://be4stboard.twboom.dev/api/sounds.json)) and the sound files themself.
 
 In terms of storage requirements, this will currently only take up about 1 megabyte, which is around 1 percent the total size of all files (with the rest being the bot itself and it's dependencies).
